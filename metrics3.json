@@ -1,0 +1,92 @@
+{
+  "kite-surf": {
+    "n_frames": 50,
+    "LK-Pyramid": {
+      "success_rate": 100.0,
+      "avg_ms": 2.4660626326484985
+    },
+    "SiamFC": {
+      "success_rate": 100.0,
+      "avg_ms": 356.0868292653043
+    },
+    "CSRT": {
+      "success_rate": 98.0,
+      "avg_ms": 177.22888220408103
+    }
+  },
+  "lab-coat": {
+    "n_frames": 47,
+    "LK-Pyramid": {
+      "success_rate": 100.0,
+      "avg_ms": 2.701370391303934
+    },
+    "SiamFC": {
+      "success_rate": 100.0,
+      "avg_ms": 341.9121493695763
+    },
+    "CSRT": {
+      "success_rate": 97.87234042553192,
+      "avg_ms": 204.22426989131282
+    }
+  },
+  "libby": {
+    "n_frames": 49,
+    "LK-Pyramid": {
+      "success_rate": 57.14285714285714,
+      "avg_ms": 1.8677745833504862
+    },
+    "SiamFC": {
+      "success_rate": 100.0,
+      "avg_ms": 338.32646027083274
+    },
+    "CSRT": {
+      "success_rate": 97.95918367346938,
+      "avg_ms": 188.77814016667097
+    }
+  },
+  "pigs": {
+    "n_frames": 79,
+    "LK-Pyramid": {
+      "success_rate": 100.0,
+      "avg_ms": 3.2377288076904964
+    },
+    "SiamFC": {
+      "success_rate": 100.0,
+      "avg_ms": 342.98875761537715
+    },
+    "CSRT": {
+      "success_rate": 98.73417721518987,
+      "avg_ms": 189.03375860256304
+    }
+  },
+  "shooting": {
+    "n_frames": 40,
+    "LK-Pyramid": {
+      "success_rate": 15.0,
+      "avg_ms": 1.2047007435897354
+    },
+    "SiamFC": {
+      "success_rate": 100.0,
+      "avg_ms": 348.0049336153716
+    },
+    "CSRT": {
+      "success_rate": 97.5,
+      "avg_ms": 198.57311007690618
+    }
+  },
+  "soapbox": {
+    "n_frames": 99,
+    "LK-Pyramid": {
+      "success_rate": 55.55555555555556,
+      "avg_ms": 2.4152562857174025
+    },
+    "SiamFC": {
+      "success_rate": 100.0,
+      "avg_ms": 328.38884770407213
+    },
+    "CSRT": {
+      "success_rate": 77.77777777777779,
+      "avg_ms": 146.85050491837092
+    }
+  }
+}

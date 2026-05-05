@@ -1,0 +1,74 @@
+{
+  "kite-surf": {
+    "n_frames": 50,
+    "success_rate": {
+      "CSRT": 0.98,
+      "KCF": 0.9
+    },
+    "avg_time_ms": {
+      "CSRT": 40.70310408667642,
+      "KCF": 12.199604076010232
+    },
+    "mean_iou_csrt_vs_kcf": 0.7519887328446202
+  },
+  "lab-coat": {
+    "n_frames": 47,
+    "success_rate": {
+      "CSRT": 0.9787234042553191,
+      "KCF": 0.48936170212765956
+    },
+    "avg_time_ms": {
+      "CSRT": 97.59605000726879,
+      "KCF": 15.563730454153342
+    },
+    "mean_iou_csrt_vs_kcf": 0.3556654234021098
+  },
+  "libby": {
+    "n_frames": 49,
+    "success_rate": {
+      "CSRT": 0.9795918367346939,
+      "KCF": 0.3673469387755102
+    },
+    "avg_time_ms": {
+      "CSRT": 55.04298332380131,
+      "KCF": 9.565887492499314
+    },
+    "mean_iou_csrt_vs_kcf": 0.31229706800379947
+  },
+  "pigs": {
+    "n_frames": 79,
+    "success_rate": {
+      "CSRT": 0.9873417721518988,
+      "KCF": 0.6455696202531646
+    },
+    "avg_time_ms": {
+      "CSRT": 53.41350000638228,
+      "KCF": 8.45077949970101
+    },
+    "mean_iou_csrt_vs_kcf": 0.5507425744116932
+  },
+  "shooting": {
+    "n_frames": 40,
+    "success_rate": {
+      "CSRT": 0.975,
+      "KCF": 0.05
+    },
+    "avg_time_ms": {
+      "CSRT": 78.28854616038883,
+      "KCF": 8.811446157499002
+    },
+    "mean_iou_csrt_vs_kcf": 0.06622950370988723
+  },
+  "soapbox": {
+    "n_frames": 99,
+    "success_rate": {
+      "CSRT": 0.7777777777777778,
+      "KCF": 0.6363636363636364
+    },
+    "avg_time_ms": {
+      "CSRT": 39.73501020025614,
+      "KCF": 11.105260224917867
+    },
+    "mean_iou_csrt_vs_kcf": 0.3913719348895628
+  }
+}
